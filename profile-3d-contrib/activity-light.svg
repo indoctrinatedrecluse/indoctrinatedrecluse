@@ -87,7 +87,7 @@
         <text x="24" y="142" class="tag" fill="#15803d">[CREATE]</text>
         <text x="106" y="142" class="repo">Marzanna</text>
         <text x="236" y="142" class="msg">main</text>
-        <text x="636" y="142" class="time" text-anchor="end">2d</text>
+        <text x="636" y="142" class="time" text-anchor="end">3d</text>
       </g>
     </a>
     <a href="https://github.com/indoctrinatedrecluse/Longwang" target="_blank" rel="noopener noreferrer">
@@ -111,7 +111,7 @@
         <text x="24" y="226" class="tag" fill="#0277bd">[PUSH]</text>
         <text x="106" y="226" class="repo">AgduBugdu</text>
         <text x="236" y="226" class="msg">1 commits</text>
-        <text x="636" y="226" class="time" text-anchor="end">4d</text>
+        <text x="636" y="226" class="time" text-anchor="end">5d</text>
       </g>
     </a>
 </svg>
