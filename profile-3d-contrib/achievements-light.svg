@@ -81,7 +81,7 @@
       <rect x="248" y="176" width="204" height="84" rx="10" fill="#e8e4f6" stroke="#6d79b5" stroke-opacity="0.9" stroke-width="1.5" class="tile-box" />
       <text x="262" y="200" font-family="'Fira Code', monospace" font-size="10" font-weight="bold" fill="#6d79b5">STARGAZER</text>
       <text x="440" y="200" text-anchor="end" font-family="'Fira Code', monospace" font-size="8" fill="#6d79b5">[LOCKED]</text>
-      <text x="262" y="224" font-family="'Fira Code', monospace" font-size="13" font-weight="bold" fill="#5e6380">8 STARS</text>
+      <text x="262" y="224" font-family="'Fira Code', monospace" font-size="13" font-weight="bold" fill="#5e6380">9 STARS</text>
       <text x="262" y="244" font-family="'Fira Code', monospace" font-size="8" letter-spacing="1px" fill="#6d79b5">25+ STARS REQUIRED</text>
     </g>
   </a>
