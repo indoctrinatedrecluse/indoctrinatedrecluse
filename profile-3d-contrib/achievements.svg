@@ -72,7 +72,7 @@
       <rect x="24" y="176" width="204" height="84" rx="10" fill="#16161e" stroke="#3d59a1" stroke-opacity="0.9" stroke-width="1.5" class="tile-box" />
       <text x="38" y="200" font-family="'Fira Code', monospace" font-size="10" font-weight="bold" fill="#3d59a1">SIGNAL</text>
       <text x="216" y="200" text-anchor="end" font-family="'Fira Code', monospace" font-size="8" fill="#3d59a1">[LOCKED]</text>
-      <text x="38" y="224" font-family="'Fira Code', monospace" font-size="13" font-weight="bold" fill="#6272a4">6 FOLLOWERS</text>
+      <text x="38" y="224" font-family="'Fira Code', monospace" font-size="13" font-weight="bold" fill="#6272a4">7 FOLLOWERS</text>
       <text x="38" y="244" font-family="'Fira Code', monospace" font-size="8" letter-spacing="1px" fill="#3d59a1">10+ FOLLOWERS REQUIRED</text>
     </g>
   </a>
