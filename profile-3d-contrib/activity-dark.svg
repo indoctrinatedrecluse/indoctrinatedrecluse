@@ -71,7 +71,7 @@
         <text x="24" y="86" class="tag" fill="#fbbf24">[STAR]</text>
         <text x="106" y="86" class="repo">WacOS</text>
         <text x="236" y="86" class="msg">starred repository</text>
-        <text x="636" y="86" class="time" text-anchor="end">14h</text>
+        <text x="636" y="86" class="time" text-anchor="end">1d</text>
       </g>
     </a>
     <a href="https://github.com/rokartur/rscode" target="_blank" rel="noopener noreferrer">
@@ -79,7 +79,7 @@
         <text x="24" y="114" class="tag" fill="#fbbf24">[STAR]</text>
         <text x="106" y="114" class="repo">rscode</text>
         <text x="236" y="114" class="msg">starred repository</text>
-        <text x="636" y="114" class="time" text-anchor="end">14h</text>
+        <text x="636" y="114" class="time" text-anchor="end">1d</text>
       </g>
     </a>
     <a href="https://github.com/the-anonymous-vigilante/WacOS_2.0" target="_blank" rel="noopener noreferrer">
@@ -87,7 +87,7 @@
         <text x="24" y="142" class="tag" fill="#fbbf24">[STAR]</text>
         <text x="106" y="142" class="repo">WacOS_2.0</text>
         <text x="236" y="142" class="msg">starred repository</text>
-        <text x="636" y="142" class="time" text-anchor="end">14h</text>
+        <text x="636" y="142" class="time" text-anchor="end">1d</text>
       </g>
     </a>
     <a href="https://github.com/jart/cosmopolitan" target="_blank" rel="noopener noreferrer">
@@ -95,7 +95,7 @@
         <text x="24" y="170" class="tag" fill="#fbbf24">[STAR]</text>
         <text x="106" y="170" class="repo">cosmopolitan</text>
         <text x="236" y="170" class="msg">starred repository</text>
-        <text x="636" y="170" class="time" text-anchor="end">14h</text>
+        <text x="636" y="170" class="time" text-anchor="end">1d</text>
       </g>
     </a>
     <a href="https://github.com/biolend83/tubehaus" target="_blank" rel="noopener noreferrer">
@@ -103,7 +103,7 @@
         <text x="24" y="198" class="tag" fill="#fbbf24">[STAR]</text>
         <text x="106" y="198" class="repo">tubehaus</text>
         <text x="236" y="198" class="msg">starred repository</text>
-        <text x="636" y="198" class="time" text-anchor="end">14h</text>
+        <text x="636" y="198" class="time" text-anchor="end">1d</text>
       </g>
     </a>
     <a href="https://github.com/neondeex/atlas-filemanager" target="_blank" rel="noopener noreferrer">
@@ -111,7 +111,7 @@
         <text x="24" y="226" class="tag" fill="#fbbf24">[STAR]</text>
         <text x="106" y="226" class="repo">atlas-filemanager</text>
         <text x="236" y="226" class="msg">starred repository</text>
-        <text x="636" y="226" class="time" text-anchor="end">14h</text>
+        <text x="636" y="226" class="time" text-anchor="end">1d</text>
       </g>
     </a>
 </svg>
