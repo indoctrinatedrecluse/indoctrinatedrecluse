@@ -87,7 +87,7 @@
         <text x="24" y="142" class="tag" fill="#bb9af3">[PR·MERGED]</text>
         <text x="106" y="142" class="repo">Anuket</text>
         <text x="236" y="142" class="msg"></text>
-        <text x="636" y="142" class="time" text-anchor="end">3h</text>
+        <text x="636" y="142" class="time" text-anchor="end">18h</text>
       </g>
     </a>
     <a href="https://github.com/indoctrinatedrecluse/Anuket" target="_blank" rel="noopener noreferrer">
@@ -95,7 +95,7 @@
         <text x="24" y="170" class="tag" fill="#bb9af3">[PR·OPENED]</text>
         <text x="106" y="170" class="repo">Anuket</text>
         <text x="236" y="170" class="msg"></text>
-        <text x="636" y="170" class="time" text-anchor="end">5h</text>
+        <text x="636" y="170" class="time" text-anchor="end">20h</text>
       </g>
     </a>
     <a href="https://github.com/renzyxreal/WacOS" target="_blank" rel="noopener noreferrer">
@@ -103,7 +103,7 @@
         <text x="24" y="198" class="tag" fill="#fbbf24">[STAR]</text>
         <text x="106" y="198" class="repo">WacOS</text>
         <text x="236" y="198" class="msg">starred repository</text>
-        <text x="636" y="198" class="time" text-anchor="end">1d</text>
+        <text x="636" y="198" class="time" text-anchor="end">2d</text>
       </g>
     </a>
     <a href="https://github.com/rokartur/rscode" target="_blank" rel="noopener noreferrer">
@@ -111,7 +111,7 @@
         <text x="24" y="226" class="tag" fill="#fbbf24">[STAR]</text>
         <text x="106" y="226" class="repo">rscode</text>
         <text x="236" y="226" class="msg">starred repository</text>
-        <text x="636" y="226" class="time" text-anchor="end">1d</text>
+        <text x="636" y="226" class="time" text-anchor="end">2d</text>
       </g>
     </a>
 </svg>
