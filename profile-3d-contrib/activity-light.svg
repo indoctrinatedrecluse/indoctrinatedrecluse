@@ -71,7 +71,7 @@
         <text x="24" y="86" class="tag" fill="#0277bd">[PUSH]</text>
         <text x="106" y="86" class="repo">Anuket</text>
         <text x="236" y="86" class="msg">1 commits</text>
-        <text x="636" y="86" class="time" text-anchor="end">2d</text>
+        <text x="636" y="86" class="time" text-anchor="end">6h</text>
       </g>
     </a>
     <a href="https://github.com/indoctrinatedrecluse/Nyx" target="_blank" rel="noopener noreferrer">
@@ -79,7 +79,7 @@
         <text x="24" y="114" class="tag" fill="#15803d">[PUBLIC]</text>
         <text x="106" y="114" class="repo">Nyx</text>
         <text x="236" y="114" class="msg">open sourced</text>
-        <text x="636" y="114" class="time" text-anchor="end">1d</text>
+        <text x="636" y="114" class="time" text-anchor="end">2d</text>
       </g>
     </a>
     <a href="https://github.com/lpestl/UnrealSlateAppTemplate" target="_blank" rel="noopener noreferrer">
@@ -87,7 +87,7 @@
         <text x="24" y="142" class="tag" fill="#b45309">[STAR]</text>
         <text x="106" y="142" class="repo">UnrealSlateAppTemplate</text>
         <text x="236" y="142" class="msg">starred repository</text>
-        <text x="636" y="142" class="time" text-anchor="end">1d</text>
+        <text x="636" y="142" class="time" text-anchor="end">2d</text>
       </g>
     </a>
     <a href="https://github.com/kirzo/ScriptableFramework" target="_blank" rel="noopener noreferrer">
@@ -95,7 +95,7 @@
         <text x="24" y="170" class="tag" fill="#b45309">[STAR]</text>
         <text x="106" y="170" class="repo">ScriptableFramework</text>
         <text x="236" y="170" class="msg">starred repository</text>
-        <text x="636" y="170" class="time" text-anchor="end">1d</text>
+        <text x="636" y="170" class="time" text-anchor="end">2d</text>
       </g>
     </a>
     <a href="https://github.com/JahongirMaxmudov/Slate-Live-Preview" target="_blank" rel="noopener noreferrer">
@@ -111,7 +111,7 @@
         <text x="24" y="226" class="tag" fill="#15803d">[CREATE]</text>
         <text x="106" y="226" class="repo">Anuket</text>
         <text x="236" y="226" class="msg">master</text>
-        <text x="636" y="226" class="time" text-anchor="end">3d</text>
+        <text x="636" y="226" class="time" text-anchor="end">4d</text>
       </g>
     </a>
 </svg>
