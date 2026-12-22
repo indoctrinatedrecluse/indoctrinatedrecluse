@@ -79,7 +79,7 @@
         <text x="24" y="114" class="tag" fill="#4ade80">[PUBLIC]</text>
         <text x="106" y="114" class="repo">Nyx</text>
         <text x="236" y="114" class="msg">open sourced</text>
-        <text x="636" y="114" class="time" text-anchor="end">22h</text>
+        <text x="636" y="114" class="time" text-anchor="end">1d</text>
       </g>
     </a>
     <a href="https://github.com/lpestl/UnrealSlateAppTemplate" target="_blank" rel="noopener noreferrer">
@@ -111,7 +111,7 @@
         <text x="24" y="226" class="tag" fill="#4ade80">[CREATE]</text>
         <text x="106" y="226" class="repo">Anuket</text>
         <text x="236" y="226" class="msg">master</text>
-        <text x="636" y="226" class="time" text-anchor="end">2d</text>
+        <text x="636" y="226" class="time" text-anchor="end">3d</text>
       </g>
     </a>
 </svg>
