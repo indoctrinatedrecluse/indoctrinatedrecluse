@@ -66,52 +66,52 @@
   </g>
   <line x1="24" y1="64" x2="636" y2="64" stroke="#3d59a1" stroke-opacity="0.6" stroke-width="1" />
   
+    <a href="https://github.com/ltvspot/norse-greek-mythology-entity-graph" target="_blank" rel="noopener noreferrer">
+      <g class="activity-row">
+        <text x="24" y="86" class="tag" fill="#fbbf24">[STAR]</text>
+        <text x="106" y="86" class="repo">norse-greek-mythology-entity-graph</text>
+        <text x="236" y="86" class="msg">starred repository</text>
+        <text x="636" y="86" class="time" text-anchor="end">6h</text>
+      </g>
+    </a>
     <a href="https://github.com/indoctrinatedrecluse/Anuket" target="_blank" rel="noopener noreferrer">
       <g class="activity-row">
-        <text x="24" y="86" class="tag" fill="#38bdf8">[PUSH]</text>
-        <text x="106" y="86" class="repo">Anuket</text>
-        <text x="236" y="86" class="msg">1 commits</text>
-        <text x="636" y="86" class="time" text-anchor="end">20h</text>
+        <text x="24" y="114" class="tag" fill="#38bdf8">[PUSH]</text>
+        <text x="106" y="114" class="repo">Anuket</text>
+        <text x="236" y="114" class="msg">1 commits</text>
+        <text x="636" y="114" class="time" text-anchor="end">15h</text>
+      </g>
+    </a>
+    <a href="https://github.com/MarcALieber/rdf_mythology" target="_blank" rel="noopener noreferrer">
+      <g class="activity-row">
+        <text x="24" y="142" class="tag" fill="#fbbf24">[STAR]</text>
+        <text x="106" y="142" class="repo">rdf_mythology</text>
+        <text x="236" y="142" class="msg">starred repository</text>
+        <text x="636" y="142" class="time" text-anchor="end">7h</text>
       </g>
     </a>
     <a href="https://github.com/indoctrinatedrecluse/Nyx" target="_blank" rel="noopener noreferrer">
       <g class="activity-row">
-        <text x="24" y="114" class="tag" fill="#4ade80">[PUBLIC]</text>
-        <text x="106" y="114" class="repo">Nyx</text>
-        <text x="236" y="114" class="msg">open sourced</text>
-        <text x="636" y="114" class="time" text-anchor="end">2d</text>
+        <text x="24" y="170" class="tag" fill="#4ade80">[PUBLIC]</text>
+        <text x="106" y="170" class="repo">Nyx</text>
+        <text x="236" y="170" class="msg">open sourced</text>
+        <text x="636" y="170" class="time" text-anchor="end">3d</text>
       </g>
     </a>
     <a href="https://github.com/lpestl/UnrealSlateAppTemplate" target="_blank" rel="noopener noreferrer">
       <g class="activity-row">
-        <text x="24" y="142" class="tag" fill="#fbbf24">[STAR]</text>
-        <text x="106" y="142" class="repo">UnrealSlateAppTemplate</text>
-        <text x="236" y="142" class="msg">starred repository</text>
-        <text x="636" y="142" class="time" text-anchor="end">2d</text>
+        <text x="24" y="198" class="tag" fill="#fbbf24">[STAR]</text>
+        <text x="106" y="198" class="repo">UnrealSlateAppTemplate</text>
+        <text x="236" y="198" class="msg">starred repository</text>
+        <text x="636" y="198" class="time" text-anchor="end">3d</text>
       </g>
     </a>
     <a href="https://github.com/kirzo/ScriptableFramework" target="_blank" rel="noopener noreferrer">
       <g class="activity-row">
-        <text x="24" y="170" class="tag" fill="#fbbf24">[STAR]</text>
-        <text x="106" y="170" class="repo">ScriptableFramework</text>
-        <text x="236" y="170" class="msg">starred repository</text>
-        <text x="636" y="170" class="time" text-anchor="end">2d</text>
-      </g>
-    </a>
-    <a href="https://github.com/JahongirMaxmudov/Slate-Live-Preview" target="_blank" rel="noopener noreferrer">
-      <g class="activity-row">
-        <text x="24" y="198" class="tag" fill="#fbbf24">[STAR]</text>
-        <text x="106" y="198" class="repo">Slate-Live-Preview</text>
-        <text x="236" y="198" class="msg">starred repository</text>
-        <text x="636" y="198" class="time" text-anchor="end">2d</text>
-      </g>
-    </a>
-    <a href="https://github.com/indoctrinatedrecluse/Anuket" target="_blank" rel="noopener noreferrer">
-      <g class="activity-row">
-        <text x="24" y="226" class="tag" fill="#4ade80">[CREATE]</text>
-        <text x="106" y="226" class="repo">Anuket</text>
-        <text x="236" y="226" class="msg">master</text>
-        <text x="636" y="226" class="time" text-anchor="end">4d</text>
+        <text x="24" y="226" class="tag" fill="#fbbf24">[STAR]</text>
+        <text x="106" y="226" class="repo">ScriptableFramework</text>
+        <text x="236" y="226" class="msg">starred repository</text>
+        <text x="636" y="226" class="time" text-anchor="end">3d</text>
       </g>
     </a>
 </svg>
