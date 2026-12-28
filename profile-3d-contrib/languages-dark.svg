@@ -98,72 +98,72 @@
     <a href="https://github.com/indoctrinatedrecluse?tab=repositories&amp;language=TypeScript" target="_blank" rel="noopener noreferrer">
       <g transform="translate(30, 80)" class="lang-row">
         <text x="0" y="12" class="lang-name" font-family="'Fira Code', 'Courier New', monospace" font-size="14" font-weight="bold">TypeScript</text>
-        <text x="540" y="12" fill="#60a5fa" font-family="'Fira Code', 'Courier New', monospace" font-size="14" font-weight="bold" text-anchor="end">28.9%</text>
+        <text x="540" y="12" fill="#60a5fa" font-family="'Fira Code', 'Courier New', monospace" font-size="14" font-weight="bold" text-anchor="end">28.5%</text>
         <rect x="0" y="22" width="540" height="8" fill="#1e1e2e" rx="4" />
-        <rect x="0" y="22" width="155" height="8" fill="url(#grad_TypeScript)" rx="4" filter="url(#glow)" />
+        <rect x="0" y="22" width="153" height="8" fill="url(#grad_TypeScript)" rx="4" filter="url(#glow)" />
       </g>
     </a>
     <!-- Row 1: Rust -->
     <a href="https://github.com/indoctrinatedrecluse?tab=repositories&amp;language=Rust" target="_blank" rel="noopener noreferrer">
       <g transform="translate(30, 125)" class="lang-row">
         <text x="0" y="12" class="lang-name" font-family="'Fira Code', 'Courier New', monospace" font-size="14" font-weight="bold">Rust</text>
-        <text x="540" y="12" fill="#fb923c" font-family="'Fira Code', 'Courier New', monospace" font-size="14" font-weight="bold" text-anchor="end">18.8%</text>
+        <text x="540" y="12" fill="#fb923c" font-family="'Fira Code', 'Courier New', monospace" font-size="14" font-weight="bold" text-anchor="end">20.7%</text>
         <rect x="0" y="22" width="540" height="8" fill="#1e1e2e" rx="4" />
-        <rect x="0" y="22" width="101" height="8" fill="url(#grad_Rust)" rx="4" filter="url(#glow)" />
+        <rect x="0" y="22" width="111" height="8" fill="url(#grad_Rust)" rx="4" filter="url(#glow)" />
       </g>
     </a>
     <!-- Row 2: C# -->
     <a href="https://github.com/indoctrinatedrecluse?tab=repositories&amp;language=C%23" target="_blank" rel="noopener noreferrer">
       <g transform="translate(30, 170)" class="lang-row">
         <text x="0" y="12" class="lang-name" font-family="'Fira Code', 'Courier New', monospace" font-size="14" font-weight="bold">C#</text>
-        <text x="540" y="12" fill="#4ade80" font-family="'Fira Code', 'Courier New', monospace" font-size="14" font-weight="bold" text-anchor="end">13.7%</text>
+        <text x="540" y="12" fill="#4ade80" font-family="'Fira Code', 'Courier New', monospace" font-size="14" font-weight="bold" text-anchor="end">13.2%</text>
         <rect x="0" y="22" width="540" height="8" fill="#1e1e2e" rx="4" />
-        <rect x="0" y="22" width="73" height="8" fill="url(#grad_Csharp)" rx="4" filter="url(#glow)" />
+        <rect x="0" y="22" width="71" height="8" fill="url(#grad_Csharp)" rx="4" filter="url(#glow)" />
       </g>
     </a>
     <!-- Row 3: C++ -->
     <a href="https://github.com/indoctrinatedrecluse?tab=repositories&amp;language=C%2B%2B" target="_blank" rel="noopener noreferrer">
       <g transform="translate(30, 215)" class="lang-row">
         <text x="0" y="12" class="lang-name" font-family="'Fira Code', 'Courier New', monospace" font-size="14" font-weight="bold">C++</text>
-        <text x="540" y="12" fill="#ec4899" font-family="'Fira Code', 'Courier New', monospace" font-size="14" font-weight="bold" text-anchor="end">11.8%</text>
+        <text x="540" y="12" fill="#ec4899" font-family="'Fira Code', 'Courier New', monospace" font-size="14" font-weight="bold" text-anchor="end">11.4%</text>
         <rect x="0" y="22" width="540" height="8" fill="#1e1e2e" rx="4" />
-        <rect x="0" y="22" width="63" height="8" fill="url(#grad_Cplusplus)" rx="4" filter="url(#glow)" />
+        <rect x="0" y="22" width="61" height="8" fill="url(#grad_Cplusplus)" rx="4" filter="url(#glow)" />
       </g>
     </a>
     <!-- Row 4: Kotlin -->
     <a href="https://github.com/indoctrinatedrecluse?tab=repositories&amp;language=Kotlin" target="_blank" rel="noopener noreferrer">
       <g transform="translate(30, 260)" class="lang-row">
         <text x="0" y="12" class="lang-name" font-family="'Fira Code', 'Courier New', monospace" font-size="14" font-weight="bold">Kotlin</text>
-        <text x="540" y="12" fill="hsl(130, 95%, 65%)" font-family="'Fira Code', 'Courier New', monospace" font-size="14" font-weight="bold" text-anchor="end">7.3%</text>
+        <text x="540" y="12" fill="hsl(130, 95%, 65%)" font-family="'Fira Code', 'Courier New', monospace" font-size="14" font-weight="bold" text-anchor="end">7.0%</text>
         <rect x="0" y="22" width="540" height="8" fill="#1e1e2e" rx="4" />
-        <rect x="0" y="22" width="39" height="8" fill="url(#grad_Kotlin)" rx="4" filter="url(#glow)" />
+        <rect x="0" y="22" width="37" height="8" fill="url(#grad_Kotlin)" rx="4" filter="url(#glow)" />
       </g>
     </a>
     <!-- Row 5: HTML -->
     <a href="https://github.com/indoctrinatedrecluse?tab=repositories&amp;language=HTML" target="_blank" rel="noopener noreferrer">
       <g transform="translate(30, 305)" class="lang-row">
         <text x="0" y="12" class="lang-name" font-family="'Fira Code', 'Courier New', monospace" font-size="14" font-weight="bold">HTML</text>
-        <text x="540" y="12" fill="#f87171" font-family="'Fira Code', 'Courier New', monospace" font-size="14" font-weight="bold" text-anchor="end">3.0%</text>
+        <text x="540" y="12" fill="#f87171" font-family="'Fira Code', 'Courier New', monospace" font-size="14" font-weight="bold" text-anchor="end">2.9%</text>
         <rect x="0" y="22" width="540" height="8" fill="#1e1e2e" rx="4" />
-        <rect x="0" y="22" width="16" height="8" fill="url(#grad_HTML)" rx="4" filter="url(#glow)" />
+        <rect x="0" y="22" width="15" height="8" fill="url(#grad_HTML)" rx="4" filter="url(#glow)" />
       </g>
     </a>
     <!-- Row 6: Zig -->
     <a href="https://github.com/indoctrinatedrecluse?tab=repositories&amp;language=Zig" target="_blank" rel="noopener noreferrer">
       <g transform="translate(30, 350)" class="lang-row">
         <text x="0" y="12" class="lang-name" font-family="'Fira Code', 'Courier New', monospace" font-size="14" font-weight="bold">Zig</text>
-        <text x="540" y="12" fill="hsl(145, 95%, 65%)" font-family="'Fira Code', 'Courier New', monospace" font-size="14" font-weight="bold" text-anchor="end">2.5%</text>
+        <text x="540" y="12" fill="hsl(145, 95%, 65%)" font-family="'Fira Code', 'Courier New', monospace" font-size="14" font-weight="bold" text-anchor="end">2.4%</text>
         <rect x="0" y="22" width="540" height="8" fill="#1e1e2e" rx="4" />
-        <rect x="0" y="22" width="13" height="8" fill="url(#grad_Zig)" rx="4" filter="url(#glow)" />
+        <rect x="0" y="22" width="12" height="8" fill="url(#grad_Zig)" rx="4" filter="url(#glow)" />
       </g>
     </a>
     <!-- Row 7: PowerShell -->
     <a href="https://github.com/indoctrinatedrecluse?tab=repositories&amp;language=PowerShell" target="_blank" rel="noopener noreferrer">
       <g transform="translate(30, 395)" class="lang-row">
         <text x="0" y="12" class="lang-name" font-family="'Fira Code', 'Courier New', monospace" font-size="14" font-weight="bold">PowerShell</text>
-        <text x="540" y="12" fill="hsl(355, 95%, 65%)" font-family="'Fira Code', 'Courier New', monospace" font-size="14" font-weight="bold" text-anchor="end">2.1%</text>
+        <text x="540" y="12" fill="hsl(355, 95%, 65%)" font-family="'Fira Code', 'Courier New', monospace" font-size="14" font-weight="bold" text-anchor="end">2.0%</text>
         <rect x="0" y="22" width="540" height="8" fill="#1e1e2e" rx="4" />
-        <rect x="0" y="22" width="11" height="8" fill="url(#grad_PowerShell)" rx="4" filter="url(#glow)" />
+        <rect x="0" y="22" width="10" height="8" fill="url(#grad_PowerShell)" rx="4" filter="url(#glow)" />
       </g>
     </a>
     <!-- Row 8: CSS -->
@@ -179,7 +179,7 @@
     <a href="https://github.com/indoctrinatedrecluse?tab=repositories&amp;language=Python" target="_blank" rel="noopener noreferrer">
       <g transform="translate(30, 485)" class="lang-row">
         <text x="0" y="12" class="lang-name" font-family="'Fira Code', 'Courier New', monospace" font-size="14" font-weight="bold">Python</text>
-        <text x="540" y="12" fill="#38bdf8" font-family="'Fira Code', 'Courier New', monospace" font-size="14" font-weight="bold" text-anchor="end">2.0%</text>
+        <text x="540" y="12" fill="#38bdf8" font-family="'Fira Code', 'Courier New', monospace" font-size="14" font-weight="bold" text-anchor="end">1.9%</text>
         <rect x="0" y="22" width="540" height="8" fill="#1e1e2e" rx="4" />
         <rect x="0" y="22" width="10" height="8" fill="url(#grad_Python)" rx="4" filter="url(#glow)" />
       </g>
